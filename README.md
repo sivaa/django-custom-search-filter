@@ -1,13 +1,10 @@
-django-custom-search-filter
-===========================
+# Search and filters in Django admin
 
-Customized django search and extended filters
+Search for a person by name or by an alternate name stored in a related record. The type filter keeps the original search term when you narrow the results.
 
-Search Customization
---------------------
-- If any child table fields has the word being search, it will display the associated main record(app/admin.py).
+*Django admin example, 2013.*
 
- Filter Customization
- --------------------
- - By default, django admin filter and search are customized. But search and filter are not.
- - So the search query string in appended when filter URL is constructed(admin/filter.html).
+## How it works
+
+- [Admin search](app/admin.py) matches related names and returns the corresponding people.
+- [Filter template](templates/admin/filter.html) carries the query into each filter link.
